@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title id="pageTitle">Clínica Odontológica | Odontologia Humanizada</title>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+    rel="stylesheet">
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="css/style.css">
+
+  <!-- JS -->
+  <script src="js/config.js" defer></script>
+  <script src="js/script.js" defer></script>
+</head>
+
+<body>
+  <header>
+    <div class="container header-container">
+      <div class="logo">
+        <span class="logo-icon">🦷</span>
+        <h1><span id="headerTitle">Dentista</span> <span id="headerSubtitle">Clinic</span></h1>
+      </div>
+      <nav>
+        <ul>
+          <li><a href="#sobre">Sobre</a></li>
+          <li><a href="#especialidade">Especialidade</a></li>
+          <li><a href="#contato">Contato</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Seção Hero -->
+    <section class="hero">
+      <div class="container hero-container">
+        <div class="hero-content">
+          <p class="hero-tag" id="heroTag"></p>
+          <h2 id="heroTitle"></h2>
+          <p class="hero-description" id="heroDescription"></p>
+          <a href="#contato" class="btn-primary" id="heroButton"></a>
+        </div>
+        <div class="hero-image">
+          <svg width="280" height="280" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path
+              d="M12 2C6.48 2 2 6.48 2 12C2 17.52 6.48 22 12 22C17.52 22 22 17.52 22 12C22 6.48 17.52 2 12 2ZM12 20C7.59 20 4 16.41 4 12C4 7.59 7.59 4 12 4C16.41 4 20 7.59 20 12C20 16.41 16.41 20 12 20Z"
+              fill="#2B7A78" />
+            <path
+              d="M12 6C9.24 6 7 8.24 7 11C7 13.76 9.24 16 12 16C14.76 16 17 13.76 17 11C17 8.24 14.76 6 12 6ZM12 14C10.34 14 9 12.66 9 11C9 9.34 10.34 8 12 8C13.66 8 15 9.34 15 11C15 12.66 13.66 14 12 14Z"
+              fill="#2B7A78" />
+            <path
+              d="M12 2C6.48 2 2 6.48 2 12C2 17.52 6.48 22 12 22C17.52 22 22 17.52 22 12C22 6.48 17.52 2 12 2ZM12 20C7.59 20 4 16.41 4 12C4 7.59 7.59 4 12 4C16.41 4 20 7.59 20 12C20 16.41 16.41 20 12 20Z"
+              fill="#2B7A78" opacity="0.3" />
+          </svg>
+        </div>
+      </div>
+    </section>
+
+    <!-- Seção Sobre -->
+    <section id="sobre" class="sobre">
+      <div class="container">
+        <div class="sobre-grid">
+          <div class="sobre-texto">
+            <span class="section-tag" id="aboutTag"></span>
+            <h2 id="aboutName"></h2>
+            <p id="aboutDescription"></p>
+          </div>
+          <div class="sobre-diferenciais" id="differentialsContainer">
+            <!-- Diferenciais serão inseridos via JS -->
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Seção Especialidade -->
+    <section id="especialidade" class="especialidade">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Especialidades</span>
+          <h2 id="specialtiesTitle"></h2>
+        </div>
+        <div class="cards-grid" id="specialtiesContainer">
+          <!-- Especialidades serão inseridas via JS -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Seção Contato / CTA -->
+    <section id="contato" class="contato">
+      <div class="container contato-container">
+        <div class="contato-info">
+          <h2 id="contactTitle"></h2>
+          <p id="contactDescription"></p>
+          <div class="contato-detalhes">
+            <p><span class="contato-icon"><i class="fas fa-location-dot"></i></span> <span id="contactCity"></span></p>
+            <p><span class="contato-icon"><i class="fas fa-phone"></i></span> <span id="contactPhone"></span></p>
+            <p><span class="contato-icon"><i class="fas fa-envelope"></i></span> <span id="contactEmail"></span></p>
+          </div>
+        </div>
+        <form class="contato-form" id="formContato">
+          <input type="text" id="formName" placeholder="Seu nome" required>
+          <input type="email" id="formEmail" placeholder="Seu e-mail" required>
+          <input type="tel" id="formPhone" placeholder="Telefone (opcional)">
+          <textarea id="formMessage" rows="4" placeholder="Como podemos ajudar?"></textarea>
+          <button type="submit" class="btn-primary" id="formButton">Enviar mensagem</button>
+          <p id="formFeedback" class="feedback-msg"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-container">
+      <p><span id="footerYear"></span> <span id="footerClinic"></span>. <span id="footerCopyright"></span></p>
+      <p class="footer-creditos" id="footerCredits"></p>
+    </div>
+  </footer>
+</body>
+
+</html>
